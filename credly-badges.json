@@ -1,0 +1,537 @@
+{
+  "profile_url": "https://www.credly.com/users/stefano-landa.0802911f",
+  "total_count": 59,
+  "badges": [
+    {
+      "id": "168c2d28-e00c-4d27-8683-2e8d9bae1add",
+      "name": "Active Directory Forest Recovery (ADFR) Foundation Partner Technical Certification",
+      "issuer": "Semperis",
+      "issued_at": "2026-10-13",
+      "expires_at": "2028-10-12",
+      "image_url": "https://images.credly.com/images/8a5cf9ca-49f1-42ef-85d8-42928773a7cc/blob",
+      "url": "https://www.credly.com/badges/168c2d28-e00c-4d27-8683-2e8d9bae1add/public_url"
+    },
+    {
+      "id": "a7f22326-8377-4034-b473-2141ca1f8ea6",
+      "name": "Directory Services Protector (DSP) Foundation Partner Technical Certification",
+      "issuer": "Semperis",
+      "issued_at": "2026-10-13",
+      "expires_at": "2028-10-12",
+      "image_url": "https://images.credly.com/images/fd8e88e3-699b-44b1-925e-47a293dfb5c7/blob",
+      "url": "https://www.credly.com/badges/a7f22326-8377-4034-b473-2141ca1f8ea6/public_url"
+    },
+    {
+      "id": "94ca88f6-8619-43b3-9032-3a9dc5e30861",
+      "name": "Migrator Foundation Partner Technical Certification",
+      "issuer": "Semperis",
+      "issued_at": "2026-10-13",
+      "expires_at": "2028-10-12",
+      "image_url": "https://images.credly.com/images/274bebf1-376a-4557-9889-341fe386a810/blob",
+      "url": "https://www.credly.com/badges/94ca88f6-8619-43b3-9032-3a9dc5e30861/public_url"
+    },
+    {
+      "id": "7e9e389d-a8a0-4b3c-a4a9-c4997d405408",
+      "name": "Semperis Partner Sales Foundation Certification",
+      "issuer": "Semperis",
+      "issued_at": "2026-09-17",
+      "expires_at": "2028-09-17",
+      "image_url": "https://images.credly.com/images/9bcef5d1-a29f-40de-a90b-e386b83ffaf8/blob",
+      "url": "https://www.credly.com/badges/7e9e389d-a8a0-4b3c-a4a9-c4997d405408/public_url"
+    },
+    {
+      "id": "cd31e101-5eb6-41d5-9262-af1f53a76240",
+      "name": "Service Provider Administrator Professional",
+      "issuer": "Cohesity",
+      "issued_at": "2026-09-11",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/6c0a7b63-7cd6-4de3-aff2-864131046c36/blob",
+      "url": "https://www.credly.com/badges/cd31e101-5eb6-41d5-9262-af1f53a76240/public_url"
+    },
+    {
+      "id": "aeead87e-4e7d-4e77-88b1-634025bc0f9b",
+      "name": "Service Provider Operator Professional",
+      "issuer": "Cohesity",
+      "issued_at": "2026-09-11",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/15718a4f-8897-4df4-b9bc-38016e2c345b/blob",
+      "url": "https://www.credly.com/badges/aeead87e-4e7d-4e77-88b1-634025bc0f9b/public_url"
+    },
+    {
+      "id": "3f93af8f-6d79-4175-ad86-eb3ff130d5c8",
+      "name": "Commvault Cloud Technical Sales Professional - CCTSP26",
+      "issuer": "Commvault",
+      "issued_at": "2026-08-25",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/ff11ed4b-686f-4c48-ab49-44d2a746d901/blob",
+      "url": "https://www.credly.com/badges/3f93af8f-6d79-4175-ad86-eb3ff130d5c8/public_url"
+    },
+    {
+      "id": "576690ae-a895-44db-b039-51cbda3e3983",
+      "name": "Commvault Cloud Sales Professional - CCSP26",
+      "issuer": "Commvault",
+      "issued_at": "2026-08-24",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/ea04bce3-8fa8-4192-a6ab-40b1c871850f/blob",
+      "url": "https://www.credly.com/badges/576690ae-a895-44db-b039-51cbda3e3983/public_url"
+    },
+    {
+      "id": "7eb57593-b0ff-439f-a647-3b82fe66ad92",
+      "name": "Commvault Cloud Administrator 2026",
+      "issuer": "Commvault",
+      "issued_at": "2026-07-01",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/2485b022-3755-4c93-b089-4b3c622d2a3c/blob",
+      "url": "https://www.credly.com/badges/7eb57593-b0ff-439f-a647-3b82fe66ad92/public_url"
+    },
+    {
+      "id": "8f0d5d22-47b4-4088-b030-fb2b37e94649",
+      "name": "Commvault Cloud Practitioner Certification",
+      "issuer": "Commvault",
+      "issued_at": "2026-07-01",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/cc0e8a3c-1e7f-4bab-9c3c-f2a2d1426b36/blob",
+      "url": "https://www.credly.com/badges/8f0d5d22-47b4-4088-b030-fb2b37e94649/public_url"
+    },
+    {
+      "id": "91b5daf9-1585-4f80-be55-1f2bb2e2e5ca",
+      "name": "Commvault Cloud Practitioner Required Courses",
+      "issuer": "Commvault",
+      "issued_at": "2026-07-01",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/aa991a7e-a18e-4a30-9ea8-f6de96db499a/blob",
+      "url": "https://www.credly.com/badges/91b5daf9-1585-4f80-be55-1f2bb2e2e5ca/public_url"
+    },
+    {
+      "id": "287b158b-0438-40f4-8e20-8e32766963ed",
+      "name": "Commvault Cloud Practitioner Elective Course",
+      "issuer": "Commvault",
+      "issued_at": "2026-04-03",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/b2f396de-d8b5-499c-9179-cb43ea76347e/blob",
+      "url": "https://www.credly.com/badges/287b158b-0438-40f4-8e20-8e32766963ed/public_url"
+    },
+    {
+      "id": "98a5eb55-17ea-4078-a661-1ffdf4c9bded",
+      "name": "Commvault Cyber Resilience Course 2026",
+      "issuer": "Commvault",
+      "issued_at": "2026-04-03",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/3d749a53-3900-4433-b0be-523b371f8218/blob",
+      "url": "https://www.credly.com/badges/98a5eb55-17ea-4078-a661-1ffdf4c9bded/public_url"
+    },
+    {
+      "id": "b81de9ab-3bab-4590-9a60-e23406164549",
+      "name": "Cohesity Certified Implementation Professional - DataProtect",
+      "issuer": "Cohesity",
+      "issued_at": "2026-03-31",
+      "expires_at": "2028-03-31",
+      "image_url": "https://images.credly.com/images/f88f5fe3-beb2-4aa9-8a1c-a2cfd888c81b/blob",
+      "url": "https://www.credly.com/badges/b81de9ab-3bab-4590-9a60-e23406164549/public_url"
+    },
+    {
+      "id": "ffa4b74c-4d83-4f20-93e4-4c67f113d964",
+      "name": "Cohesity Certified Implementation Professional - DataProtect",
+      "issuer": "Cohesity",
+      "issued_at": "2026-03-31",
+      "expires_at": "2028-03-31",
+      "image_url": "https://images.credly.com/images/f88f5fe3-beb2-4aa9-8a1c-a2cfd888c81b/blob",
+      "url": "https://www.credly.com/badges/ffa4b74c-4d83-4f20-93e4-4c67f113d964/public_url"
+    },
+    {
+      "id": "42b69b8e-6da1-4d44-94ee-0d0fdd5bf1c1",
+      "name": "Cohesity Certified Protection Associate - DataProtect",
+      "issuer": "Cohesity",
+      "issued_at": "2026-03-30",
+      "expires_at": "2028-03-30",
+      "image_url": "https://images.credly.com/images/92a24f2b-8fb5-4305-a3ad-769bac0e3014/blob",
+      "url": "https://www.credly.com/badges/42b69b8e-6da1-4d44-94ee-0d0fdd5bf1c1/public_url"
+    },
+    {
+      "id": "430001d4-1b8a-481f-9feb-0de8ed203eeb",
+      "name": "Cohesity Certified Protection Associate - DataProtect",
+      "issuer": "Cohesity",
+      "issued_at": "2026-03-30",
+      "expires_at": "2028-03-30",
+      "image_url": "https://images.credly.com/images/92a24f2b-8fb5-4305-a3ad-769bac0e3014/blob",
+      "url": "https://www.credly.com/badges/430001d4-1b8a-481f-9feb-0de8ed203eeb/public_url"
+    },
+    {
+      "id": "1f7be50c-f1d0-483b-a4b1-5f8e5fb6a075",
+      "name": "Cohesity NetBackup 11.0: Administration",
+      "issuer": "Cohesity",
+      "issued_at": "2026-02-04",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/069bbae5-a5ab-4255-9a7a-15e1d3590895/blob",
+      "url": "https://www.credly.com/badges/1f7be50c-f1d0-483b-a4b1-5f8e5fb6a075/public_url"
+    },
+    {
+      "id": "4b97b8b2-d93c-420e-802f-99bcd30cfc81",
+      "name": "Sizing Cohesity Solutions",
+      "issuer": "Cohesity",
+      "issued_at": "2025-05-29",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/51ab96fd-6df2-4be2-b861-083ee268b691/image.png",
+      "url": "https://www.credly.com/badges/4b97b8b2-d93c-420e-802f-99bcd30cfc81/public_url"
+    },
+    {
+      "id": "e23b4c28-7c21-4c6c-8950-ce240c9c38a6",
+      "name": "Cohesity Platform Foundations",
+      "issuer": "Cohesity",
+      "issued_at": "2025-02-04",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/0c2d08dd-94d1-48fa-9ef1-1febebd8f238/blob",
+      "url": "https://www.credly.com/badges/e23b4c28-7c21-4c6c-8950-ce240c9c38a6/public_url"
+    },
+    {
+      "id": "fa306ade-8fab-4d68-814e-c02698eb577a",
+      "name": "File and Object Technical Sales Associate",
+      "issuer": "Cohesity",
+      "issued_at": "2025-02-04",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/d094fcae-25e8-4c7e-bb84-00a3a11070b1/blob",
+      "url": "https://www.credly.com/badges/fa306ade-8fab-4d68-814e-c02698eb577a/public_url"
+    },
+    {
+      "id": "7c9a8838-3667-43ce-9852-48eafade5e01",
+      "name": "Commvault Support Foundations 2024 (CSF24)",
+      "issuer": "Commvault",
+      "issued_at": "2025-02-03",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/ab502a7f-d1b9-4695-9337-c5b139705d18/blob",
+      "url": "https://www.credly.com/badges/7c9a8838-3667-43ce-9852-48eafade5e01/public_url"
+    },
+    {
+      "id": "997a535b-2555-494b-addf-a9d9fea3b977",
+      "name": "Commvault Cloud Technical Sales Professional - CCTSP25",
+      "issuer": "Commvault",
+      "issued_at": "2025-01-31",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/549b0abb-fbcb-4484-ba54-88cc46317264/image.png",
+      "url": "https://www.credly.com/badges/997a535b-2555-494b-addf-a9d9fea3b977/public_url"
+    },
+    {
+      "id": "7c6d3638-3409-4113-bc45-ac04d61a17b4",
+      "name": "Commvault Cloud Sales Professional - CCSP25",
+      "issuer": "Commvault",
+      "issued_at": "2025-01-13",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/79e8bddb-9c3b-4caa-8188-dd2eeafe4eb3/image.png",
+      "url": "https://www.credly.com/badges/7c6d3638-3409-4113-bc45-ac04d61a17b4/public_url"
+    },
+    {
+      "id": "ce86beb3-ef9f-4360-8fb5-65e2c6b63f3b",
+      "name": "Instructor Recognition - 50 Students Reached",
+      "issuer": "Skillable",
+      "issued_at": "2024-12-04",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/f937a49f-0eed-48fc-bb78-d37311c407c7/image.png",
+      "url": "https://www.credly.com/badges/ce86beb3-ef9f-4360-8fb5-65e2c6b63f3b/public_url"
+    },
+    {
+      "id": "10190709-ce82-48cf-9cd0-226224949e93",
+      "name": "VSE+ Veritas NetBackup Appliances 5.0",
+      "issuer": "Veritas now part of Cohesity",
+      "issued_at": "2024-09-19",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/61d75b41-ef3e-4a29-9d4e-73072b8cfbad/blob",
+      "url": "https://www.credly.com/badges/10190709-ce82-48cf-9cd0-226224949e93/public_url"
+    },
+    {
+      "id": "35f3d356-c81e-465c-a065-7068cfe70f27",
+      "name": "VSE+ Veritas NetBackup Flex Appliance 3.0",
+      "issuer": "Veritas now part of Cohesity",
+      "issued_at": "2024-09-19",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/984c2b2f-9810-4bb3-9517-d1c327ebe7be/blob",
+      "url": "https://www.credly.com/badges/35f3d356-c81e-465c-a065-7068cfe70f27/public_url"
+    },
+    {
+      "id": "1a4afe02-cad5-4f13-8203-095f7d883f5e",
+      "name": "VSE Veritas Alta Data Protection – Customer Business Value",
+      "issuer": "Veritas now part of Cohesity",
+      "issued_at": "2024-09-18",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/faf29bac-e2f9-4858-ad7a-10e0c7bd39d1/blob",
+      "url": "https://www.credly.com/badges/1a4afe02-cad5-4f13-8203-095f7d883f5e/public_url"
+    },
+    {
+      "id": "0754d98a-33d7-4faf-81f4-b0093047d81d",
+      "name": "VSE Veritas NetBackup 10.0",
+      "issuer": "Veritas now part of Cohesity",
+      "issued_at": "2024-09-18",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/dce872f4-6632-4a40-9ede-738e15c92734/blob",
+      "url": "https://www.credly.com/badges/0754d98a-33d7-4faf-81f4-b0093047d81d/public_url"
+    },
+    {
+      "id": "c0712519-91a5-4ea0-be39-4f64eb06fd0c",
+      "name": "VSE Veritas NetBackup Appliances 5.0",
+      "issuer": "Veritas now part of Cohesity",
+      "issued_at": "2024-09-18",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/ab35e437-22bd-4b58-a155-af334be2816c/blob",
+      "url": "https://www.credly.com/badges/c0712519-91a5-4ea0-be39-4f64eb06fd0c/public_url"
+    },
+    {
+      "id": "9f5b6f23-29d5-45ac-81d4-c15fa89d7013",
+      "name": "VSE Veritas NetBackup Flex Appliance 3.0",
+      "issuer": "Veritas now part of Cohesity",
+      "issued_at": "2024-09-18",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/abaa2f88-a253-41a9-88fc-8613b2ddb65d/blob",
+      "url": "https://www.credly.com/badges/9f5b6f23-29d5-45ac-81d4-c15fa89d7013/public_url"
+    },
+    {
+      "id": "31da8615-7608-4456-96c7-b58073e2b962",
+      "name": "VSA Veritas Alta SaaS Protection",
+      "issuer": "Veritas now part of Cohesity",
+      "issued_at": "2024-06-12",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/a1c22aca-2451-42de-9814-6ac03c419160/blob",
+      "url": "https://www.credly.com/badges/31da8615-7608-4456-96c7-b58073e2b962/public_url"
+    },
+    {
+      "id": "e47bbf03-e618-4abd-a66a-4c1dd06b32e4",
+      "name": "VSA NetBackup Flex Appliance Sizing and Performance Tuning",
+      "issuer": "Veritas now part of Cohesity",
+      "issued_at": "2024-06-10",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/1752c4c2-50c9-4f29-b140-9340918394e2/blob",
+      "url": "https://www.credly.com/badges/e47bbf03-e618-4abd-a66a-4c1dd06b32e4/public_url"
+    },
+    {
+      "id": "c57fd66d-1c7c-45e9-9a78-2b68781071a2",
+      "name": "VSA Resiliency to Ransomware",
+      "issuer": "Veritas now part of Cohesity",
+      "issued_at": "2024-06-10",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/64a88362-400f-4fc9-97ae-9c98ebd33bab/image.png",
+      "url": "https://www.credly.com/badges/c57fd66d-1c7c-45e9-9a78-2b68781071a2/public_url"
+    },
+    {
+      "id": "22d357d6-1611-443f-994b-c28ed77c2407",
+      "name": "Metallic Technical Sales Professional - METSP24",
+      "issuer": "Commvault",
+      "issued_at": "2024-04-16",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/fda4f9c0-08ba-476f-bcd3-7173d9c4c274/image.png",
+      "url": "https://www.credly.com/badges/22d357d6-1611-443f-994b-c28ed77c2407/public_url"
+    },
+    {
+      "id": "f5ea4770-7b8a-45c1-8b1e-424c0a028082",
+      "name": "Instructor Recognition - 25 Students Reached",
+      "issuer": "Skillable",
+      "issued_at": "2024-04-10",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/39062840-39ce-47d5-9847-77cb60ccf5e9/LODS_Students_Reached_Badges_Role-03.png",
+      "url": "https://www.credly.com/badges/f5ea4770-7b8a-45c1-8b1e-424c0a028082/public_url"
+    },
+    {
+      "id": "c415a890-7ec2-4edf-a0e0-bf040b426198",
+      "name": "VSE Veritas Fundamentals",
+      "issuer": "Veritas now part of Cohesity",
+      "issued_at": "2024-04-03",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/ece8d45a-5014-492b-a8b7-d0898ff49710/Fundas_edited.png",
+      "url": "https://www.credly.com/badges/c415a890-7ec2-4edf-a0e0-bf040b426198/public_url"
+    },
+    {
+      "id": "d140dc83-7efe-4e65-9daa-9dbfb5e2654a",
+      "name": "VSE+ Veritas NetBackup 10.1",
+      "issuer": "Veritas now part of Cohesity",
+      "issued_at": "2024-04-03",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/b867dd29-9021-4caa-844d-10967c1bd3a7/blob",
+      "url": "https://www.credly.com/badges/d140dc83-7efe-4e65-9daa-9dbfb5e2654a/public_url"
+    },
+    {
+      "id": "58e7fc91-aa2b-412d-adb1-2f4bc7b7c5c8",
+      "name": "RTA - Rubrik Technical Associate",
+      "issuer": "Rubrik",
+      "issued_at": "2024-03-29",
+      "expires_at": "2026-03-29",
+      "image_url": "https://images.credly.com/images/275e8ddd-8578-4472-869e-75178cd6544e/LOGO_Rubrik_RTA_20210726_v1_.png",
+      "url": "https://www.credly.com/badges/58e7fc91-aa2b-412d-adb1-2f4bc7b7c5c8/public_url"
+    },
+    {
+      "id": "7695763c-6132-403b-8e5a-40fb2adbe783",
+      "name": "Instructor Recognition - 10 Students Reached",
+      "issuer": "Skillable",
+      "issued_at": "2024-02-21",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/6f76e88a-752d-4932-a019-6d766a8b83d9/LODS_Students_Reached_Badges_Role-02.png",
+      "url": "https://www.credly.com/badges/7695763c-6132-403b-8e5a-40fb2adbe783/public_url"
+    },
+    {
+      "id": "a179b46e-4f38-4d88-a16e-8b4184558965",
+      "name": "Instructor Recognition - First Class Delivered",
+      "issuer": "Skillable",
+      "issued_at": "2023-12-16",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/e9235cf3-519f-404b-ab34-181d98ea6c2a/image.png",
+      "url": "https://www.credly.com/badges/a179b46e-4f38-4d88-a16e-8b4184558965/public_url"
+    },
+    {
+      "id": "55e517bb-9c08-4d52-a930-95994c53f952",
+      "name": "Instructor Recognition - First Student Reached",
+      "issuer": "Skillable",
+      "issued_at": "2023-12-16",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/80f536f6-80d8-4dd5-a7ce-63a157b4c79d/image.png",
+      "url": "https://www.credly.com/badges/55e517bb-9c08-4d52-a930-95994c53f952/public_url"
+    },
+    {
+      "id": "fee28c6f-5593-46ed-9af8-b78c7b434369",
+      "name": "Commvault Services Associate",
+      "issuer": "Commvault",
+      "issued_at": "2023-10-11",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/201283d6-8449-4654-8512-f5b89a98721d/image.png",
+      "url": "https://www.credly.com/badges/fee28c6f-5593-46ed-9af8-b78c7b434369/public_url"
+    },
+    {
+      "id": "d253eade-3488-4e72-ad51-9d2493cb77b5",
+      "name": "Cohesity Data Security Sales Associate",
+      "issuer": "Cohesity",
+      "issued_at": "2023-09-14",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/b06ae7e3-2195-4097-bc9f-29e094f81b85/image.png",
+      "url": "https://www.credly.com/badges/d253eade-3488-4e72-ad51-9d2493cb77b5/public_url"
+    },
+    {
+      "id": "05bd430d-8c62-414e-97da-c29d9c27ccfc",
+      "name": "Cohesity File and Object Associate",
+      "issuer": "Cohesity",
+      "issued_at": "2023-09-14",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/d4111659-4d4c-4ffb-b705-f43ff7f72f6e/image.png",
+      "url": "https://www.credly.com/badges/05bd430d-8c62-414e-97da-c29d9c27ccfc/public_url"
+    },
+    {
+      "id": "48e0c2fe-3700-4800-b9c1-83ca92b06c46",
+      "name": "Data Cloud Sales Associate",
+      "issuer": "Cohesity",
+      "issued_at": "2023-09-14",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/b451eade-836e-490d-b630-b69c05f2cdc8/image.png",
+      "url": "https://www.credly.com/badges/48e0c2fe-3700-4800-b9c1-83ca92b06c46/public_url"
+    },
+    {
+      "id": "99c283fb-6450-4354-a4b8-0d5ee0932cb3",
+      "name": "Cohesity Cloud Services Sales Accreditation",
+      "issuer": "Cohesity",
+      "issued_at": "2023-09-13",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/f34af4ff-a1b4-45de-bda3-f1a798ea3571/image.png",
+      "url": "https://www.credly.com/badges/99c283fb-6450-4354-a4b8-0d5ee0932cb3/public_url"
+    },
+    {
+      "id": "59aa7bef-18ac-4729-bd77-efd05bd2f711",
+      "name": "Cohesity Data Cloud Technical Sales Associate Accreditation",
+      "issuer": "Cohesity",
+      "issued_at": "2023-09-13",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/0e3b291c-41e4-4f3f-82be-b0c73b6e212c/image.png",
+      "url": "https://www.credly.com/badges/59aa7bef-18ac-4729-bd77-efd05bd2f711/public_url"
+    },
+    {
+      "id": "183a0ad8-9002-4cb6-98c6-0ca8648c0571",
+      "name": "Cohesity Data Security Technical Sales Associate Accreditation",
+      "issuer": "Cohesity",
+      "issued_at": "2023-09-12",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/865e0f9d-801b-4dc8-b33a-768ea9870b9a/image.png",
+      "url": "https://www.credly.com/badges/183a0ad8-9002-4cb6-98c6-0ca8648c0571/public_url"
+    },
+    {
+      "id": "c70485d8-c166-4ae1-962f-97b658798c2c",
+      "name": "Commvault Solution Architect - CVSA24",
+      "issuer": "Commvault",
+      "issued_at": "2023-08-25",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/d549657e-54d7-4100-9e1e-f22ec8536176/image.png",
+      "url": "https://www.credly.com/badges/c70485d8-c166-4ae1-962f-97b658798c2c/public_url"
+    },
+    {
+      "id": "0e50ffa9-e703-42ef-b416-bfc00179e88e",
+      "name": "Commvault Certified Engineer - CommCell Console",
+      "issuer": "Commvault",
+      "issued_at": "2023-03-16",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/9f30416a-c8e6-4157-81d8-000452c78566/image.png",
+      "url": "https://www.credly.com/badges/0e50ffa9-e703-42ef-b416-bfc00179e88e/public_url"
+    },
+    {
+      "id": "e8b83c89-68d5-4ed3-af22-0961ef745c3b",
+      "name": "Commvault Certified Professional 2023",
+      "issuer": "Commvault",
+      "issued_at": "2022-11-21",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/da1ad6b9-80ac-47be-be24-613da49d74b2/CredlyBadges-v1.7-FINAL_Professional.png",
+      "url": "https://www.credly.com/badges/e8b83c89-68d5-4ed3-af22-0961ef745c3b/public_url"
+    },
+    {
+      "id": "6a9047c7-cf81-425e-b448-7a2b1c173e50",
+      "name": "Commvault Core Enablement - CASP",
+      "issuer": "Commvault",
+      "issued_at": "2022-10-25",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/daee7d6d-d42b-4150-9902-c774c393e55d/CredlyBadges-v1.7-FINAL_Core-CASP.png",
+      "url": "https://www.credly.com/badges/6a9047c7-cf81-425e-b448-7a2b1c173e50/public_url"
+    },
+    {
+      "id": "40d8a26c-67c7-45de-bbc8-c9214d6034c5",
+      "name": "Commvault Core Enablement - MSP",
+      "issuer": "Commvault",
+      "issued_at": "2022-10-25",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/79d2530b-44fb-4b71-a0bb-746e991166ae/CredlyBadges-v1.7-FINAL_Core-MSP.png",
+      "url": "https://www.credly.com/badges/40d8a26c-67c7-45de-bbc8-c9214d6034c5/public_url"
+    },
+    {
+      "id": "97f7c3a6-56fb-4a60-8aae-4ed101243115",
+      "name": "Commvault Solutions Architect",
+      "issuer": "Commvault",
+      "issued_at": "2022-10-11",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/e2c5bf26-3bba-4191-aee7-ef9b49d091e9/CredlyBadges-v1.7-FINAL_SolutionArchitect.png",
+      "url": "https://www.credly.com/badges/97f7c3a6-56fb-4a60-8aae-4ed101243115/public_url"
+    },
+    {
+      "id": "da976fc9-46dc-46bc-b99d-c1c3804befda",
+      "name": "Commvault Technical Sales Professional (2023)",
+      "issuer": "Commvault",
+      "issued_at": "2022-10-05",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/6a5f3050-b673-4eeb-abfd-dbf6a1feab76/image.png",
+      "url": "https://www.credly.com/badges/da976fc9-46dc-46bc-b99d-c1c3804befda/public_url"
+    },
+    {
+      "id": "1d8f0357-22fa-49f8-b57a-d8fa2a4eb1b6",
+      "name": "Commvault Sales Professional (2023)",
+      "issuer": "Commvault",
+      "issued_at": "2022-10-04",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/c7fdbd08-c9fe-4246-8bc6-2d3e2115ce35/image.png",
+      "url": "https://www.credly.com/badges/1d8f0357-22fa-49f8-b57a-d8fa2a4eb1b6/public_url"
+    },
+    {
+      "id": "f7a13c66-165a-4639-a761-7ccbd874c50c",
+      "name": "VMware Certified Professional 6.5 – Data Center Virtualization",
+      "issuer": "Broadcom",
+      "issued_at": "2018-10-03",
+      "expires_at": "2026-06-30",
+      "image_url": "https://images.credly.com/images/a3d00169-b217-463b-a82f-d4ccb0716268/vmware_Cert_P_DCV6.5.png",
+      "url": "https://www.credly.com/badges/f7a13c66-165a-4639-a761-7ccbd874c50c/public_url"
+    },
+    {
+      "id": "44aa16b2-e40c-4b75-88a3-463541c794b9",
+      "name": "VMware vSphere 6.5 Foundations",
+      "issuer": "Broadcom",
+      "issued_at": "2018-10-02",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/081d54b5-d010-4062-a323-b17758606f2a/vmware_knowledge_vsphere6.png",
+      "url": "https://www.credly.com/badges/44aa16b2-e40c-4b75-88a3-463541c794b9/public_url"
+    }
+  ]
+}

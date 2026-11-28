@@ -38,7 +38,7 @@
           }
         });
       },
-      { threshold: 0.1 }
+      { threshold: 0.08 }
     );
     revealItems.forEach((el) => observer.observe(el));
   } else {
@@ -55,7 +55,7 @@
     });
   }
 
-  // 5. Sync public repositories from GitHub (@Stevaz014)
+  // 5. Sync public repositories from GitHub (@Stevaz014) on Home page
   const githubGrid = document.getElementById("github-grid");
   const langColors = {
     TypeScript: "lang-ts",
@@ -143,4 +143,234 @@
   }
 
   hydrateGitHubRepos();
+
+  // 6. Credly Certifications Grid on "Chi Sono" page
+  const credlyGrid = document.getElementById("credly-grid");
+  const credlyFilters = document.getElementById("credly-filters");
+  const credlySearch = document.getElementById("credly-search");
+  const credlyMoreWrap = document.getElementById("credly-more-wrap");
+  const credlyMoreBtn = document.getElementById("credly-more-btn");
+  const credlyTotalCount = document.getElementById("credly-total-count");
+
+  if (credlyGrid) {
+    let allBadges = [];
+    let activeVendor = "all";
+    let searchQuery = "";
+    let showAll = false;
+    const INITIAL_LIMIT = 12;
+
+    function matchesVendor(badge, filter) {
+      if (filter === "all") return true;
+      const issuer = (badge.issuer || "").toLowerCase();
+      if (filter === "Cohesity") {
+        return issuer.includes("cohesity") || issuer.includes("veritas");
+      }
+      return issuer.includes(filter.toLowerCase());
+    }
+
+    function formatDateIt(isoStr) {
+      if (!isoStr) return "";
+      const d = new Date(isoStr);
+      if (Number.isNaN(d.getTime())) return isoStr;
+      return d.toLocaleDateString("it-IT", { month: "short", year: "numeric" });
+    }
+
+    function renderBadges() {
+      const q = searchQuery.trim().toLowerCase();
+      const filtered = allBadges.filter((b) => {
+        if (!matchesVendor(b, activeVendor)) return false;
+        if (!q) return true;
+        return (
+          (b.name || "").toLowerCase().includes(q) ||
+          (b.issuer || "").toLowerCase().includes(q)
+        );
+      });
+
+      credlyGrid.innerHTML = "";
+
+      if (filtered.length === 0) {
+        const empty = document.createElement("div");
+        empty.className = "card credly-empty";
+        empty.textContent = "Nessuna certificazione trovata per questo filtro.";
+        credlyGrid.appendChild(empty);
+        if (credlyMoreWrap) credlyMoreWrap.hidden = true;
+        return;
+      }
+
+      const visible = showAll ? filtered : filtered.slice(0, INITIAL_LIMIT);
+
+      visible.forEach((b) => {
+        const card = document.createElement("a");
+        card.href = b.url;
+        card.target = "_blank";
+        card.rel = "noopener noreferrer";
+        card.className = "card badge-card";
+        card.title = `Verifica "${b.name}" su Credly`;
+
+        const imgWrap = document.createElement("div");
+        imgWrap.className = "badge-img-wrap";
+        const img = document.createElement("img");
+        img.src = b.image_url;
+        img.alt = b.name;
+        img.loading = "lazy";
+        imgWrap.appendChild(img);
+
+        const info = document.createElement("div");
+        info.className = "badge-info";
+
+        const issuer = document.createElement("span");
+        issuer.className = "mono badge-issuer";
+        issuer.textContent = b.issuer.replace("Veritas now part of Cohesity", "Veritas / Cohesity");
+
+        const title = document.createElement("h3");
+        title.className = "badge-title";
+        title.textContent = b.name;
+
+        const date = document.createElement("span");
+        date.className = "mono badge-date";
+        date.textContent = `Rilasciata: ${formatDateIt(b.issued_at)}`;
+
+        info.append(issuer, title, date);
+        card.append(imgWrap, info);
+        credlyGrid.appendChild(card);
+      });
+
+      if (credlyMoreWrap && credlyMoreBtn) {
+        if (filtered.length > INITIAL_LIMIT) {
+          credlyMoreWrap.hidden = false;
+          credlyMoreBtn.textContent = showAll
+            ? "Mostra meno certificazioni"
+            : `Mostra tutte (${filtered.length})`;
+        } else {
+          credlyMoreWrap.hidden = true;
+        }
+      }
+    }
+
+    fetch("./credly-badges.json")
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error("Failed"))))
+      .then((data) => {
+        const rawBadges = Array.isArray(data.badges) ? data.badges : [];
+        const seenKeys = new Set();
+        allBadges = rawBadges.filter((b) => {
+          const key = `${b.name}|${b.issued_at}`;
+          if (seenKeys.has(key)) return false;
+          seenKeys.add(key);
+          return true;
+        });
+        if (credlyTotalCount && allBadges.length > 0) {
+          credlyTotalCount.textContent = String(allBadges.length);
+        }
+        renderBadges();
+      })
+      .catch(() => {
+        credlyGrid.innerHTML =
+          '<div class="card credly-empty">Consulta tutte le certificazioni direttamente sul mio <a href="https://www.credly.com/users/stefano-landa.0802911f" target="_blank" rel="noopener noreferrer">profilo ufficiale Credly &nearr;</a>.</div>';
+      });
+
+    if (credlyFilters) {
+      credlyFilters.addEventListener("click", (e) => {
+        const btn = e.target.closest(".filter-pill");
+        if (!btn) return;
+        credlyFilters.querySelectorAll(".filter-pill").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeVendor = btn.getAttribute("data-filter") || "all";
+        showAll = false;
+        renderBadges();
+      });
+    }
+
+    if (credlySearch) {
+      credlySearch.addEventListener("input", () => {
+        searchQuery = credlySearch.value || "";
+        showAll = false;
+        renderBadges();
+      });
+    }
+
+    if (credlyMoreBtn) {
+      credlyMoreBtn.addEventListener("click", () => {
+        showAll = !showAll;
+        renderBadges();
+      });
+    }
+  }
+
+  // 7. Contact Form Submission (Hostinger PHP handler with mailto fallback)
+  const contactForm = document.getElementById("contact-form");
+  const statusBox = document.getElementById("form-status");
+  const submitBtn = document.getElementById("submit-btn");
+
+  if (contactForm && statusBox && submitBtn) {
+    contactForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      statusBox.hidden = true;
+      statusBox.className = "form-status";
+
+      const formData = new FormData(contactForm);
+      const payload = {
+        name: String(formData.get("name") || "").trim(),
+        email: String(formData.get("email") || "").trim(),
+        subject: String(formData.get("subject") || "Contatto dal sito").trim(),
+        message: String(formData.get("message") || "").trim(),
+        website: String(formData.get("website") || "").trim(),
+      };
+
+      if (!payload.name || !payload.email || !payload.message) {
+        statusBox.textContent = "Compila tutti i campi obbligatori contrassegnati con *.";
+        statusBox.classList.add("error");
+        statusBox.hidden = false;
+        return;
+      }
+
+      submitBtn.disabled = true;
+      const btnText = submitBtn.querySelector("span");
+      const prevLabel = btnText ? btnText.textContent : "Invia messaggio";
+      if (btnText) btnText.textContent = "Invio in corso...";
+
+      try {
+        const res = await fetch("./send-mail.php", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(payload),
+        });
+
+        if (res.status === 404 || res.status === 405 || window.location.protocol === "file:") {
+          // Local preview fallback without PHP server
+          const mailto = `mailto:info@stefanolanda.it?subject=${encodeURIComponent(
+            "[stefanolanda.it] " + payload.subject
+          )}&body=${encodeURIComponent(
+            `Nome: ${payload.name}\nEmail: ${payload.email}\n\n${payload.message}`
+          )}`;
+          window.location.href = mailto;
+          statusBox.textContent = "Apertura del tuo programma di posta per completare l'invio a info@stefanolanda.it.";
+          statusBox.classList.add("success");
+          statusBox.hidden = false;
+          return;
+        }
+
+        const result = await res.json();
+        if (res.ok && result.ok) {
+          statusBox.textContent = result.message || "Messaggio inviato correttamente!";
+          statusBox.classList.add("success");
+          statusBox.hidden = false;
+          contactForm.reset();
+        } else {
+          statusBox.textContent =
+            (result && result.error) ||
+            "Non è stato possibile inviare il messaggio. Scrivimi pure a info@stefanolanda.it.";
+          statusBox.classList.add("error");
+          statusBox.hidden = false;
+        }
+      } catch {
+        statusBox.textContent =
+          "Errore di connessione durante l'invio. Puoi scrivermi direttamente a info@stefanolanda.it.";
+        statusBox.classList.add("error");
+        statusBox.hidden = false;
+      } finally {
+        submitBtn.disabled = false;
+        if (btnText) btnText.textContent = prevLabel;
+      }
+    });
+  }
 })();

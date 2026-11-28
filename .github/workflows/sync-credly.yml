@@ -1,0 +1,83 @@
+name: Sync Credly Certifications
+
+on:
+  schedule:
+    - cron: '0 7 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-badges:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch all public Credly badges
+        run: |
+          python3 - << 'EOF'
+          import json
+          import urllib.request
+
+          slug = "stefano-landa.0802911f"
+          page = 1
+          seen = set()
+          badges = []
+
+          while page <= 10:
+              url = f"https://www.credly.com/users/{slug}/badges.json?page={page}"
+              req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "stefanolanda.it-sync"})
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  payload = json.loads(resp.read().decode("utf-8"))
+              items = payload.get("data", [])
+              if not items:
+                  break
+              for b in items:
+                  bid = b.get("id")
+                  if not bid or bid in seen:
+                      continue
+                  seen.add(bid)
+                  tpl = b.get("badge_template", {})
+                  entities = b.get("issuer", {}).get("entities", [])
+                  issuer = ""
+                  for ent in entities:
+                      if ent.get("primary"):
+                          issuer = ent.get("entity", {}).get("name", "")
+                          break
+                  if not issuer and entities:
+                      issuer = entities[0].get("entity", {}).get("name", "")
+                  badges.append({
+                      "id": bid,
+                      "name": tpl.get("name", ""),
+                      "issuer": issuer,
+                      "issued_at": b.get("issued_at_date") or (b.get("issued_at", "")[:10]),
+                      "expires_at": b.get("expires_at_date"),
+                      "image_url": b.get("image_url") or tpl.get("image_url", ""),
+                      "url": f"https://www.credly.com/badges/{bid}/public_url"
+                  })
+              if not payload.get("metadata", {}).get("next_page_url") and len(badges) >= payload.get("metadata", {}).get("total_count", 0):
+                  break
+              page += 1
+
+          badges.sort(key=lambda x: x.get("issued_at") or "", reverse=True)
+          out = {
+              "profile_url": f"https://www.credly.com/users/{slug}",
+              "total_count": len(badges),
+              "badges": badges
+          }
+          with open("credly-badges.json", "w", encoding="utf-8") as f:
+              json.dump(out, f, ensure_ascii=False, indent=2)
+          print(f"Synced {len(badges)} badges.")
+          EOF
+
+      - name: Commit updated badges if changed
+        run: |
+          if [[ -n "$(git status --porcelain credly-badges.json)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add credly-badges.json
+            git commit -m "chore: sync Credly certifications"
+            git push
+          fi
