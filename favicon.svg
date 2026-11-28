@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="16" fill="#0B0E14"/>
-  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#232B3A" stroke-width="2"/>
-  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="26" letter-spacing="-1">SL</text>
-  <circle cx="50" cy="44" r="3.5" fill="#0066CC"/>
+  <rect width="64" height="64" rx="16" fill="#335A79"/>
+  <rect x="0" y="46" width="64" height="4" fill="#FFFFFF"/>
+  <rect x="0" y="50" width="64" height="1.5" fill="#BC363B"/>
+  <rect x="0" y="51.5" width="64" height="1.5" fill="#141212"/>
+  <rect x="0" y="53" width="64" height="4" fill="#FFFFFF"/>
+  <text x="50%" y="44%" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="25" letter-spacing="-1">SL</text>
 </svg>

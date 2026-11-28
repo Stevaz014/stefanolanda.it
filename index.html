@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it" data-theme="dark">
+<html lang="it" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -40,7 +40,7 @@
   <div class="ambient-bg" aria-hidden="true">
     <div class="glow glow-1"></div>
     <div class="glow glow-2"></div>
-    <div class="noise-overlay"></div>
+    <div class="glow glow-3"></div>
   </div>
 
   <!-- Top Navigation -->
@@ -58,7 +58,7 @@
       </ul>
 
       <div class="nav-actions">
-        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Cambia tema chiaro/scuro" title="Cambia tema">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Cambia tema chiaro/scuro" title="Cambia tema chiaro/scuro">
           <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
@@ -80,9 +80,9 @@
       </div>
 
       <h1 class="hero-title">
-        Catturare la <span class="serif-italic">luce</span>,<br />
-        costruire con il <span class="serif-italic">codice</span>,<br />
-        raccontare una <span class="serif-italic">passione</span>.
+        Catturare la <span class="serif-italic accent-word">luce</span>,<br />
+        costruire con il <span class="serif-italic accent-word">codice</span>,<br />
+        raccontare una <span class="serif-italic accent-word">passione</span>.
       </h1>
 
       <p class="hero-subtitle">
@@ -93,7 +93,7 @@
       <!-- Quick Bento Pillars -->
       <div class="pillar-strip">
         <a href="#fotografia" class="pillar-chip">
-          <span class="pillar-icon" aria-hidden="true">
+          <span class="pillar-icon icon-photo" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
               <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
               <circle cx="12" cy="13" r="4"></circle>
@@ -106,7 +106,7 @@
         </a>
 
         <a href="#progetti" class="pillar-chip">
-          <span class="pillar-icon" aria-hidden="true">
+          <span class="pillar-icon icon-code" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
               <polyline points="16 18 22 12 16 6"></polyline>
               <polyline points="8 6 2 12 8 18"></polyline>
@@ -119,7 +119,7 @@
         </a>
 
         <a href="#podcast" class="pillar-chip pillar-chip-blucerchiato">
-          <span class="pillar-icon" aria-hidden="true">
+          <span class="pillar-icon icon-podcast" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
               <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
               <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
@@ -169,13 +169,13 @@
           <div class="vf-center">
             <div class="aperture-graphic" aria-hidden="true">
               <svg viewBox="0 0 120 120" fill="none">
-                <circle cx="60" cy="60" r="54" stroke="currentColor" stroke-opacity="0.18" stroke-width="1.2"/>
-                <circle cx="60" cy="60" r="38" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="4 4"/>
-                <circle cx="60" cy="60" r="18" stroke="currentColor" stroke-opacity="0.7" stroke-width="1.5"/>
-                <line x1="60" y1="0" x2="60" y2="14" stroke="currentColor" stroke-opacity="0.35"/>
-                <line x1="60" y1="106" x2="60" y2="120" stroke="currentColor" stroke-opacity="0.35"/>
-                <line x1="0" y1="60" x2="14" y2="60" stroke="currentColor" stroke-opacity="0.35"/>
-                <line x1="106" y1="60" x2="120" y2="60" stroke="currentColor" stroke-opacity="0.35"/>
+                <circle cx="60" cy="60" r="54" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.3"/>
+                <circle cx="60" cy="60" r="38" stroke="currentColor" stroke-opacity="0.4" stroke-width="1.3" stroke-dasharray="4 4"/>
+                <circle cx="60" cy="60" r="18" stroke="currentColor" stroke-opacity="0.8" stroke-width="1.6"/>
+                <line x1="60" y1="0" x2="60" y2="14" stroke="currentColor" stroke-opacity="0.4"/>
+                <line x1="60" y1="106" x2="60" y2="120" stroke="currentColor" stroke-opacity="0.4"/>
+                <line x1="0" y1="60" x2="14" y2="60" stroke="currentColor" stroke-opacity="0.4"/>
+                <line x1="106" y1="60" x2="120" y2="60" stroke="currentColor" stroke-opacity="0.4"/>
               </svg>
             </div>
             <h3>Il mio diario visivo</h3>
@@ -287,13 +287,12 @@
     <!-- Section 3: Podcast -->
     <section id="podcast" class="section reveal">
       <div class="card podcast-showcase">
-        <!-- Iconic Blucerchiato Band Accent -->
-        <div class="blucerchiato-band" aria-hidden="true" title="Colori blucerchiati">
+        <!-- Authentic U.C. Sampdoria Blucerchiato Band: Blu - Bianco - Rosso - Nero - Bianco - Blu -->
+        <div class="blucerchiato-band" aria-hidden="true" title="Fascia blucerchiata">
           <span class="band-blue"></span>
           <span class="band-white"></span>
           <span class="band-red"></span>
           <span class="band-black"></span>
-          <span class="band-red"></span>
           <span class="band-white"></span>
           <span class="band-blue"></span>
         </div>
@@ -332,15 +331,22 @@
             </div>
           </div>
 
-          <!-- Podcast Cover / Teaser Player Mock -->
+          <!-- Podcast Cover Inspired by Iconic Blucerchiata Jersey -->
           <div class="podcast-player-card">
             <div class="cover-art">
-              <div class="cover-stripes" aria-hidden="true">
-                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
-              </div>
-              <div class="cover-inner">
+              <div class="cover-top">
                 <span class="mono cover-kicker">PODCAST DI STEFANO LANDA</span>
-                <strong class="cover-name">Sciarpa<br/>Blucerchiata<br/><em>a Bergamo</em></strong>
+              </div>
+
+              <div class="jersey-band" aria-hidden="true">
+                <span class="band-white"></span>
+                <span class="band-red"></span>
+                <span class="band-black"></span>
+                <span class="band-white"></span>
+              </div>
+
+              <div class="cover-inner">
+                <strong class="cover-name">Sciarpa Blucerchiata <em>a Bergamo</em></strong>
               </div>
             </div>
 

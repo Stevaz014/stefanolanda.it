@@ -5,21 +5,24 @@
     yearEl.textContent = String(new Date().getFullYear());
   }
 
-  // 2. Theme Toggle (Dark / Light)
+  // 2. Theme Toggle (Default: Bright Daylight Light)
   const root = document.documentElement;
   const themeBtn = document.getElementById("theme-toggle");
-  const savedTheme = localStorage.getItem("sl-theme");
+  const THEME_KEY = "sl-theme-v2";
+  const savedTheme = localStorage.getItem(THEME_KEY);
 
   if (savedTheme === "light" || savedTheme === "dark") {
     root.setAttribute("data-theme", savedTheme);
+  } else {
+    root.setAttribute("data-theme", "light");
   }
 
   if (themeBtn) {
     themeBtn.addEventListener("click", () => {
-      const current = root.getAttribute("data-theme") === "light" ? "light" : "dark";
-      const next = current === "dark" ? "light" : "dark";
+      const current = root.getAttribute("data-theme") === "dark" ? "dark" : "light";
+      const next = current === "light" ? "dark" : "light";
       root.setAttribute("data-theme", next);
-      localStorage.setItem("sl-theme", next);
+      localStorage.setItem(THEME_KEY, next);
     });
   }
 
