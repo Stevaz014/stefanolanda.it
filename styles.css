@@ -194,6 +194,10 @@ body {
   display: none;
 }
 
+.nav-links li {
+  flex-shrink: 0;
+}
+
 .nav-links a {
   display: inline-block;
   white-space: nowrap;
