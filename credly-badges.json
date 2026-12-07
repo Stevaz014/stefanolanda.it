@@ -1,7 +1,16 @@
 {
   "profile_url": "https://www.credly.com/users/stefano-landa.0802911f",
-  "total_count": 59,
+  "total_count": 60,
   "badges": [
+    {
+      "id": "b70fbb8d-c3a4-43e5-8d0d-857f41a5b7c5",
+      "name": "Active Directory Forest Recovery (ADFR) Advanced Partner Technical Certification",
+      "issuer": "Semperis",
+      "issued_at": "2026-12-07",
+      "expires_at": "2028-12-06",
+      "image_url": "https://images.credly.com/images/4a18441f-7f17-4c80-95df-d3918141212d/blob",
+      "url": "https://www.credly.com/badges/b70fbb8d-c3a4-43e5-8d0d-857f41a5b7c5/public_url"
+    },
     {
       "id": "168c2d28-e00c-4d27-8683-2e8d9bae1add",
       "name": "Active Directory Forest Recovery (ADFR) Foundation Partner Technical Certification",
