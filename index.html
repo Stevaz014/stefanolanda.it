@@ -19,6 +19,15 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
+  <script>
+    (function () {
+      var launchAt = Date.parse("2026-12-25T00:00:00+01:00");
+      if (Date.now() >= launchAt) {
+        window.location.replace("./preview.html");
+      }
+    })();
+  </script>
+
   <style>
     *, *::before, *::after {
       box-sizing: border-box;
@@ -205,6 +214,44 @@
       margin-bottom: 1.35rem;
     }
 
+    /* Countdown */
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.65rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .cd-unit {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 0.78rem 0.5rem;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    }
+
+    .cd-val {
+      font-family: "JetBrains Mono", monospace;
+      font-size: clamp(1.45rem, 3.2vw, 2rem);
+      font-weight: 500;
+      line-height: 1.1;
+      color: #ffffff;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cd-label {
+      margin-top: 0.28rem;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.66rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #7dd3fc;
+    }
+
     .horizon-bar span {
       display: block;
       width: 42%;
@@ -265,6 +312,15 @@
         border-radius: 22px;
         padding: 1.4rem;
       }
+
+      .countdown {
+        gap: 0.45rem;
+      }
+
+      .cd-unit {
+        padding: 0.65rem 0.35rem;
+        border-radius: 12px;
+      }
     }
   </style>
 </head>
@@ -282,17 +338,36 @@
 
       <div class="status-badge">
         <span class="pulse" aria-hidden="true"></span>
-        <span>Work in Progress</span>
+        <span>Online dal 25 Dicembre</span>
       </div>
     </header>
 
     <main class="glass-panel">
-      <span class="kicker">stefanolanda.it // nuovo orizzonte</span>
+      <span class="kicker">stefanolanda.it // lancio ufficiale 25.12</span>
       <h1>Lavori in <span class="serif">corso</span>.</h1>
       <p>
         Sto progettando un nuovo spazio personale dedicato a tecnologia, fotografia e nuove idee.
-        Il sito sarà online prossimamente: nel frattempo puoi trovarmi qui sotto.
+        Il sito sarà online automaticamente il 25 dicembre a mezzanotte.
       </p>
+
+      <div class="countdown" role="timer" aria-live="polite" aria-label="Conto alla rovescia al lancio">
+        <div class="cd-unit">
+          <span class="cd-val" id="cd-days">00</span>
+          <span class="cd-label">Giorni</span>
+        </div>
+        <div class="cd-unit">
+          <span class="cd-val" id="cd-hours">00</span>
+          <span class="cd-label">Ore</span>
+        </div>
+        <div class="cd-unit">
+          <span class="cd-val" id="cd-mins">00</span>
+          <span class="cd-label">Minuti</span>
+        </div>
+        <div class="cd-unit">
+          <span class="cd-val" id="cd-secs">00</span>
+          <span class="cd-label">Secondi</span>
+        </div>
+      </div>
 
       <div class="horizon-bar" aria-hidden="true"><span></span></div>
 
@@ -304,5 +379,44 @@
       </nav>
     </main>
   </div>
+
+  <script>
+    (function () {
+      var launchAt = Date.parse("2026-12-25T00:00:00+01:00");
+      var dEl = document.getElementById("cd-days");
+      var hEl = document.getElementById("cd-hours");
+      var mEl = document.getElementById("cd-mins");
+      var sEl = document.getElementById("cd-secs");
+
+      function pad(n) {
+        return String(n).padStart(2, "0");
+      }
+
+      function tick() {
+        var diff = launchAt - Date.now();
+        if (diff <= 0) {
+          dEl.textContent = "00";
+          hEl.textContent = "00";
+          mEl.textContent = "00";
+          sEl.textContent = "00";
+          window.location.replace("./preview.html");
+          return;
+        }
+        var totalSecs = Math.floor(diff / 1000);
+        var days = Math.floor(totalSecs / 86400);
+        var hours = Math.floor((totalSecs % 86400) / 3600);
+        var mins = Math.floor((totalSecs % 3600) / 60);
+        var secs = totalSecs % 60;
+
+        dEl.textContent = pad(days);
+        hEl.textContent = pad(hours);
+        mEl.textContent = pad(mins);
+        sEl.textContent = pad(secs);
+      }
+
+      tick();
+      setInterval(tick, 1000);
+    })();
+  </script>
 </body>
 </html>

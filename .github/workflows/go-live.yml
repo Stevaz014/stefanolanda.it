@@ -1,0 +1,55 @@
+name: Go Live 25/12
+
+on:
+  schedule:
+    # 23:00 UTC del 24/12 = 00:00 CET (Europe/Rome) del 25/12
+    - cron: '0 23 24 12 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-site:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Promote preview.html to index.html and remove noindex
+        run: |
+          if [ ! -f preview.html ]; then
+            echo "preview.html non trovato: il sito è già online."
+            exit 0
+          fi
+
+          git mv -f preview.html index.html
+          if [ -f under-construction.jpg ]; then
+            git rm -f under-construction.jpg
+          fi
+
+          python3 - << 'EOF'
+          from pathlib import Path
+          import re
+
+          for fname in ("index.html", "chi-sono.html", "contatti.html"):
+              p = Path(fname)
+              if not p.is_file():
+                  continue
+              text = p.read_text(encoding="utf-8")
+              text = re.sub(r'\s*<meta\s+name="robots"\s+content="noindex,\s*nofollow"\s*/?>\s*\n?', "\n", text)
+              text = text.replace("preview.html", "index.html")
+              p.write_text(text, encoding="utf-8")
+          EOF
+
+      - name: Commit and push go-live changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --cached --quiet && git diff --quiet; then
+            echo "Nessuna modifica da committare."
+            exit 0
+          fi
+          git add -A
+          git commit -m "chore: go live — promote site to index.html"
+          git push
