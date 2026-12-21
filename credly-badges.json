@@ -84,6 +84,15 @@
       "url": "https://www.credly.com/badges/576690ae-a895-44db-b039-51cbda3e3983/public_url"
     },
     {
+      "id": "8f0d5d22-47b4-4088-b030-fb2b37e94649",
+      "name": "Commvault Certified Practitioner",
+      "issuer": "Commvault",
+      "issued_at": "2026-07-01",
+      "expires_at": null,
+      "image_url": "https://images.credly.com/images/cc0e8a3c-1e7f-4bab-9c3c-f2a2d1426b36/blob",
+      "url": "https://www.credly.com/badges/8f0d5d22-47b4-4088-b030-fb2b37e94649/public_url"
+    },
+    {
       "id": "7eb57593-b0ff-439f-a647-3b82fe66ad92",
       "name": "Commvault Cloud Administrator 2026",
       "issuer": "Commvault",
@@ -91,15 +100,6 @@
       "expires_at": null,
       "image_url": "https://images.credly.com/images/2485b022-3755-4c93-b089-4b3c622d2a3c/blob",
       "url": "https://www.credly.com/badges/7eb57593-b0ff-439f-a647-3b82fe66ad92/public_url"
-    },
-    {
-      "id": "8f0d5d22-47b4-4088-b030-fb2b37e94649",
-      "name": "Commvault Cloud Practitioner Certification",
-      "issuer": "Commvault",
-      "issued_at": "2026-07-01",
-      "expires_at": null,
-      "image_url": "https://images.credly.com/images/cc0e8a3c-1e7f-4bab-9c3c-f2a2d1426b36/blob",
-      "url": "https://www.credly.com/badges/8f0d5d22-47b4-4088-b030-fb2b37e94649/public_url"
     },
     {
       "id": "91b5daf9-1585-4f80-be55-1f2bb2e2e5ca",
